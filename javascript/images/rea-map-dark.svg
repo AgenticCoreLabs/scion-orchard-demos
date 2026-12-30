@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 798 362" width="798" height="362" role="img" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+<title>How the parts of REA import each other, with the number of imports, read from the graph that Scion-Orchard made of REA.</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 L9.5 5 L0 9.2 z" fill="#87918B"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 L9.5 5 L0 9.2 z" fill="#3EB8A4"/></marker><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 L9.5 5 L0 9.2 z" fill="#F5B84B"/></marker><pattern id="d" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#2C3430"/></pattern></defs>
+<rect width="798" height="362" rx="14" fill="#121614"/>
+<rect width="798" height="362" rx="14" fill="url(#d)"/>
+<path d="M220 61 L304 61" fill="none" stroke="#87918B" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M125 92 L125 150" fill="none" stroke="#87918B" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M220 181 L304 181" fill="none" stroke="#87918B" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M494 181 L578 181" fill="none" stroke="#87918B" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M399 212 L399 270" fill="none" stroke="#87918B" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M125 212 L125 301 L304 301" fill="none" stroke="#87918B" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M673 212 L673 301 L494 301" fill="none" stroke="#87918B" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="30" y="30" width="190" height="62" rx="8" fill="#14302B" stroke="#3EB8A4" stroke-width="1.2"/>
+<text x="125" y="56.5" font-size="14" font-weight="600" text-anchor="middle" fill="#5CCBB9">The ways in</text>
+<text x="125" y="75.5" font-size="13" text-anchor="middle" fill="#9DA6A1">243 files</text>
+<rect x="304" y="30" width="190" height="62" rx="8" fill="#121614" stroke="#6E7872" stroke-width="1.2"/>
+<text x="399" y="56.5" font-size="14" font-weight="600" text-anchor="middle" fill="#F2F4F2">The tool list</text>
+<text x="399" y="75.5" font-size="13" text-anchor="middle" fill="#9DA6A1">156 files</text>
+<rect x="30" y="150" width="190" height="62" rx="8" fill="#121614" stroke="#6E7872" stroke-width="1.2"/>
+<text x="125" y="176.5" font-size="14" font-weight="600" text-anchor="middle" fill="#F2F4F2">The work</text>
+<text x="125" y="195.5" font-size="13" text-anchor="middle" fill="#9DA6A1">589 files</text>
+<rect x="304" y="150" width="190" height="62" rx="8" fill="#121614" stroke="#6E7872" stroke-width="1.2"/>
+<text x="399" y="176.5" font-size="14" font-weight="600" text-anchor="middle" fill="#F2F4F2">Readers and engines</text>
+<text x="399" y="195.5" font-size="13" text-anchor="middle" fill="#9DA6A1">1,047 files</text>
+<rect x="578" y="150" width="190" height="62" rx="8" fill="#121614" stroke="#6E7872" stroke-width="1.2"/>
+<text x="673" y="176.5" font-size="14" font-weight="600" text-anchor="middle" fill="#F2F4F2">The helpers</text>
+<text x="673" y="195.5" font-size="13" text-anchor="middle" fill="#9DA6A1">240 files</text>
+<rect x="304" y="270" width="190" height="62" rx="8" fill="#14302B" stroke="#3EB8A4" stroke-width="1.2"/>
+<text x="399" y="296.5" font-size="14" font-weight="600" text-anchor="middle" fill="#5CCBB9">The rules</text>
+<text x="399" y="315.5" font-size="13" text-anchor="middle" fill="#9DA6A1">1,621 files</text>
+<rect x="244.87" y="51" width="34.26" height="20" rx="6" fill="#121614"/>
+<text x="262" y="65" font-size="12" font-weight="600" text-anchor="middle" fill="#9DA6A1">185</text>
+<rect x="107.87" y="111" width="34.26" height="20" rx="6" fill="#121614"/>
+<text x="125" y="125" font-size="12" font-weight="600" text-anchor="middle" fill="#9DA6A1">458</text>
+<rect x="244.87" y="171" width="34.26" height="20" rx="6" fill="#121614"/>
+<text x="262" y="185" font-size="12" font-weight="600" text-anchor="middle" fill="#9DA6A1">303</text>
+<rect x="513.438" y="171" width="45.125" height="20" rx="6" fill="#121614"/>
+<text x="536" y="185" font-size="12" font-weight="600" text-anchor="middle" fill="#9DA6A1">1,615</text>
+<rect x="376.438" y="231" width="45.125" height="20" rx="6" fill="#121614"/>
+<text x="399" y="245" font-size="12" font-weight="600" text-anchor="middle" fill="#9DA6A1">5,149</text>
+<rect x="102.438" y="246.5" width="45.125" height="20" rx="6" fill="#121614"/>
+<text x="125" y="260.5" font-size="12" font-weight="600" text-anchor="middle" fill="#9DA6A1">3,124</text>
+<rect x="655.87" y="246.5" width="34.26" height="20" rx="6" fill="#121614"/>
+<text x="673" y="260.5" font-size="12" font-weight="600" text-anchor="middle" fill="#9DA6A1">578</text>
+</svg>

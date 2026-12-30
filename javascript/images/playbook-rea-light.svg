@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1322 958" width="1322" height="958" role="img" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+<title>Look inside an app, and prove it: 6 phases, 6 places, read from the files of the Playbook</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 L9.5 5 L0 9.2 z" fill="#66706B"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 L9.5 5 L0 9.2 z" fill="#166B5E"/></marker><marker id="w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 L9.5 5 L0 9.2 z" fill="#855400"/></marker><pattern id="d" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#DDE2DF"/></pattern></defs>
+<rect width="1322" height="958" rx="14" fill="#F4F6F5"/>
+<rect width="1322" height="958" rx="14" fill="url(#d)"/>
+<rect x="20" y="46" width="1282" height="854" rx="10" fill="#FFFFFF" stroke="#DDE2DF" stroke-width="1.2"/>
+<path d="M20 130 H1302" stroke="#DDE2DF"/>
+<text x="36" y="206" font-size="15" font-weight="600" fill="#121614">Lead</text>
+<text x="36" y="225" font-size="13" fill="#166B5E">a person</text>
+<path d="M20 288 H1302" stroke="#DDE2DF"/>
+<text x="36" y="329" font-size="15" font-weight="600" fill="#121614">Scout</text>
+<text x="36" y="348" font-size="13" fill="#4A524E">an agent</text>
+<path d="M20 376 H1302" stroke="#DDE2DF"/>
+<text x="36" y="417" font-size="15" font-weight="600" fill="#121614">Analyst</text>
+<text x="36" y="436" font-size="13" fill="#4A524E">an agent</text>
+<path d="M20 464 H1302" stroke="#DDE2DF"/>
+<text x="36" y="540" font-size="15" font-weight="600" fill="#121614">Runner</text>
+<text x="36" y="559" font-size="13" fill="#4A524E">an agent</text>
+<path d="M20 622 H1302" stroke="#DDE2DF"/>
+<text x="36" y="663" font-size="15" font-weight="600" fill="#121614">Checker</text>
+<text x="36" y="682" font-size="13" fill="#4A524E">an agent</text>
+<path d="M20 710 H1302" stroke="#DDE2DF"/>
+<text x="36" y="751" font-size="15" font-weight="600" fill="#121614">Maker</text>
+<text x="36" y="770" font-size="13" fill="#4A524E">an agent</text>
+<path d="M20 798 H1302" stroke="#DDE2DF"/>
+<text x="36" y="824" font-size="13" font-weight="600" fill="#4A524E">Hands on</text>
+<path d="M138 46 V900" stroke="#DDE2DF"/>
+<text x="158" y="73" font-size="15" font-weight="600" fill="#121614">1  Connect</text>
+<rect x="156" y="88" width="112.485" height="26" rx="13" fill="#FBF3E2" stroke="#C99A45" stroke-width="1.2"/>
+<text x="212.243" y="106" font-size="13" font-weight="600" text-anchor="middle" fill="#855400">trusted source</text>
+<text x="158" y="824" font-size="13" fill="#4A524E">REA is connected, and a</text>
+<text x="158" y="842" font-size="13" fill="#4A524E">note says which tools are</text>
+<text x="158" y="860" font-size="13" fill="#4A524E">ready and which are not</text>
+<path d="M332 46 V900" stroke="#DDE2DF"/>
+<text x="352" y="73" font-size="15" font-weight="600" fill="#121614">2  Question</text>
+<rect x="350" y="88" width="140.84" height="26" rx="13" fill="#FBF3E2" stroke="#C99A45" stroke-width="1.2"/>
+<text x="420.42" y="106" font-size="13" font-weight="600" text-anchor="middle" fill="#855400">permission to look</text>
+<text x="352" y="824" font-size="13" fill="#4A524E">one question about one</text>
+<text x="352" y="842" font-size="13" fill="#4A524E">app, and a note that says</text>
+<text x="352" y="860" font-size="13" fill="#4A524E">why we may look inside it</text>
+<path d="M526 46 V900" stroke="#DDE2DF"/>
+<text x="546" y="73" font-size="15" font-weight="600" fill="#121614">3  Look</text>
+<text x="546" y="824" font-size="13" fill="#4A524E">a map of the feature, with</text>
+<text x="546" y="842" font-size="13" fill="#4A524E">an evidence id for each</text>
+<text x="546" y="860" font-size="13" fill="#4A524E">place</text>
+<path d="M720 46 V900" stroke="#DDE2DF"/>
+<text x="740" y="73" font-size="15" font-weight="600" fill="#121614">4  Run</text>
+<rect x="738" y="88" width="71.94" height="26" rx="13" fill="#FBF3E2" stroke="#C99A45" stroke-width="1.2"/>
+<text x="773.97" y="106" font-size="13" font-weight="600" text-anchor="middle" fill="#855400">safe run</text>
+<text x="740" y="824" font-size="13" fill="#4A524E">what the app did when it</text>
+<text x="740" y="842" font-size="13" fill="#4A524E">ran, or the reason why no</text>
+<text x="740" y="860" font-size="13" fill="#4A524E">run was needed</text>
+<path d="M914 46 V900" stroke="#DDE2DF"/>
+<text x="934" y="73" font-size="15" font-weight="600" fill="#121614">5  Prove</text>
+<rect x="932" y="88" width="65.5759" height="26" rx="13" fill="#FBF3E2" stroke="#C99A45" stroke-width="1.2"/>
+<text x="964.788" y="106" font-size="13" font-weight="600" text-anchor="middle" fill="#855400">proven</text>
+<text x="934" y="824" font-size="13" fill="#4A524E">a list of findings, each</text>
+<text x="934" y="842" font-size="13" fill="#4A524E">with its proof and what is</text>
+<text x="934" y="860" font-size="13" fill="#4A524E">still unknown</text>
+<path d="M1108 46 V900" stroke="#DDE2DF"/>
+<text x="1128" y="73" font-size="15" font-weight="600" fill="#121614">6  Build</text>
+<rect x="1126" y="88" width="98.4359" height="26" rx="13" fill="#FBF3E2" stroke="#C99A45" stroke-width="1.2"/>
+<text x="1175.22" y="106" font-size="13" font-weight="600" text-anchor="middle" fill="#855400">own version</text>
+<text x="1128" y="824" font-size="13" fill="#4A524E">an own version that was</text>
+<text x="1128" y="842" font-size="13" fill="#4A524E">compared with the</text>
+<text x="1128" y="860" font-size="13" fill="#4A524E">original, and the saved</text>
+<text x="1128" y="878" font-size="13" fill="#4A524E">evidence</text>
+<path d="M238 231 L238 310" fill="none" stroke="#66706B" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M432 196 L432 222" fill="none" stroke="#66706B" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M312 332 L332 332 L332 174 L358 174" fill="none" stroke="#66706B" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M626 354 L626 398" fill="none" stroke="#66706B" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M506 244 L526 244 L526 332 L552 332" fill="none" stroke="#66706B" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M820 530 L820 556" fill="none" stroke="#66706B" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M700 420 L720 420 L720 508 L746 508" fill="none" stroke="#66706B" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1014 442 L1014 644" fill="none" stroke="#66706B" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M894 578 L914 578 L914 420 L940 420" fill="none" stroke="#66706B" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1208 732 L1208 688" fill="none" stroke="#66706B" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1208 644 L1208 354" fill="none" stroke="#66706B" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1088 666 L1108 666 L1108 754 L1134 754" fill="none" stroke="#66706B" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1282 332 L1314 332 L1314 24 L145 24 L145 209 L164 209" fill="none" stroke="#166B5E" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#g)"/>
+<rect x="505.772" y="11" width="310.457" height="26" rx="13" fill="#E7F1EF" stroke="#166B5E" stroke-width="1.2"/>
+<text x="661" y="29" font-size="13" font-weight="600" text-anchor="middle" fill="#105248">What you learned goes into the next version</text>
+<rect x="164" y="187" width="148" height="44" rx="8" fill="#E7F1EF" stroke="#166B5E" stroke-width="1.2"/>
+<text x="238" y="214" font-size="14" font-weight="600" text-anchor="middle" fill="#105248">Install</text>
+<rect x="164" y="310" width="148" height="44" rx="8" fill="#FFFFFF" stroke="#838C87" stroke-width="1.2"/>
+<text x="238" y="337" font-size="14" font-weight="600" text-anchor="middle" fill="#121614">Check</text>
+<rect x="358" y="152" width="148" height="44" rx="8" fill="#E7F1EF" stroke="#166B5E" stroke-width="1.2"/>
+<text x="432" y="179" font-size="14" font-weight="600" text-anchor="middle" fill="#105248">Ask</text>
+<rect x="358" y="222" width="148" height="44" rx="8" fill="#E7F1EF" stroke="#166B5E" stroke-width="1.2"/>
+<text x="432" y="249" font-size="14" font-weight="600" text-anchor="middle" fill="#105248">Permission</text>
+<rect x="552" y="310" width="148" height="44" rx="8" fill="#FFFFFF" stroke="#838C87" stroke-width="1.2"/>
+<text x="626" y="337" font-size="14" font-weight="600" text-anchor="middle" fill="#121614">Route</text>
+<rect x="552" y="398" width="148" height="44" rx="8" fill="#FFFFFF" stroke="#838C87" stroke-width="1.2"/>
+<text x="626" y="425" font-size="14" font-weight="600" text-anchor="middle" fill="#121614">Read</text>
+<rect x="746" y="486" width="148" height="44" rx="8" fill="#FFFFFF" stroke="#838C87" stroke-width="1.2"/>
+<text x="820" y="513" font-size="14" font-weight="600" text-anchor="middle" fill="#121614">Plan</text>
+<rect x="746" y="556" width="148" height="44" rx="8" fill="#FFFFFF" stroke="#838C87" stroke-width="1.2"/>
+<text x="820" y="583" font-size="14" font-weight="600" text-anchor="middle" fill="#121614">Watch</text>
+<rect x="940" y="398" width="148" height="44" rx="8" fill="#FFFFFF" stroke="#838C87" stroke-width="1.2"/>
+<text x="1014" y="425" font-size="14" font-weight="600" text-anchor="middle" fill="#121614">Findings</text>
+<rect x="940" y="644" width="148" height="44" rx="8" fill="#FFFFFF" stroke="#838C87" stroke-width="1.2"/>
+<text x="1014" y="671" font-size="14" font-weight="600" text-anchor="middle" fill="#121614">Challenge</text>
+<rect x="1134" y="732" width="148" height="44" rx="8" fill="#FFFFFF" stroke="#838C87" stroke-width="1.2"/>
+<text x="1208" y="759" font-size="14" font-weight="600" text-anchor="middle" fill="#121614">Make</text>
+<rect x="1134" y="644" width="148" height="44" rx="8" fill="#FFFFFF" stroke="#838C87" stroke-width="1.2"/>
+<text x="1208" y="671" font-size="14" font-weight="600" text-anchor="middle" fill="#121614">Compare</text>
+<rect x="1134" y="310" width="148" height="44" rx="8" fill="#FFFFFF" stroke="#838C87" stroke-width="1.2"/>
+<text x="1208" y="337" font-size="14" font-weight="600" text-anchor="middle" fill="#121614">Save</text>
+<rect x="20" y="925" width="34" height="18" rx="9" fill="#FBF3E2" stroke="#C99A45" stroke-width="1.2"/>
+<text x="64" y="939" font-size="13" fill="#4A524E">A business word that a person must check before this phase goes on</text>
+</svg>

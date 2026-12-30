@@ -1,0 +1,41 @@
+# The tests of the Rust edition. They read the program from the folder scion-orchard-rs
+# beside this repository, and build it from there.
+[package]
+name = "scion-orchard-rs-tests"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+publish = false
+autobins = false
+
+# The program itself, so that a test can start it.
+[[bin]]
+name = "orchard"
+path = "../../scion-orchard-rs/crates/orchard-cli/src/main.rs"
+test = false
+
+[dependencies]
+orchard-core = { path = "../../scion-orchard-rs/crates/orchard-core" }
+orchard-vcs = { path = "../../scion-orchard-rs/crates/orchard-vcs" }
+orchard-governance = { path = "../../scion-orchard-rs/crates/orchard-governance" }
+orchard-graph = { path = "../../scion-orchard-rs/crates/orchard-graph" }
+orchard-work = { path = "../../scion-orchard-rs/crates/orchard-work" }
+orchard-net = { path = "../../scion-orchard-rs/crates/orchard-net" }
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+hex = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+base64 = "0.22"
+sha2 = "0.10"
+
+# Making a key with a passphrase is slow on purpose. Without these two, the tests wait
+# many times longer for it than a user does.
+[profile.dev.package.scrypt]
+opt-level = 3
+
+[profile.dev.package.salsa20]
+opt-level = 3
+
+[workspace]

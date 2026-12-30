@@ -1,0 +1,7 @@
+# Results of test runs
+out/
+target/
+
+# A working folder's own state, and key folders. Never commit a key.
+.orchard/
+*.key
