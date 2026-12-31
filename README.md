@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="images/demos-phone.png">
+    <img src="images/demos.png" width="100%" alt="Play before you use your own files. A robot hand does the steps, and a human hand signs.">
+  </picture>
+</p>
+
 # Scion-Orchard demos, examples and tests
 
 Things to play, read and copy for [Scion-Orchard](https://agenticcorelabs.github.io/scion-orchard/). The program itself is not here. It comes in two separate editions:
@@ -11,12 +18,32 @@ Choose one edition and stay with it. Some commands have another name in the othe
 
 Each demo is one page of commands. You type them, and the page shows what the program answers.
 
-| Demo | What you see | JavaScript | Rust |
-| --- | --- | --- | --- |
-| **The sample shop** | Five commands to your first answer. Then an AI offers a change, and you decide | [Play](javascript/DEMO.md) | [Play](rust/DEMO.md) |
-| **Three teams, one Playbook** | Marketing, sales and success work in order. A step waits until a person has checked a business word | [Play](javascript/GO-TO-MARKET.md) | [Play](rust/GO-TO-MARKET.md) |
-| **A small company** | Teams, a closed folder, a new person, a working day, and somebody who leaves | [Play](javascript/COMPANY.md) | [Play](rust/COMPANY.md) |
-| **Agents look inside an app** | Five AI places and one person do 13 steps. Each step ends with the yes of the person | [Play](javascript/LOOK-INSIDE-AN-APP.md) | [Play](rust/LOOK-INSIDE-AN-APP.md) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="images/shop.png" width="100%" alt="The sample shop">
+      <p>Five commands to your first answer. Then an AI offers a change, and you decide.</p>
+      <p><b>Play:</b> <a href="javascript/DEMO.md">JavaScript</a> · <a href="rust/DEMO.md">Rust</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="images/teams.png" width="100%" alt="Three teams, one Playbook">
+      <p>Marketing, sales and success work in order. A step waits until a person has checked a business word.</p>
+      <p><b>Play:</b> <a href="javascript/GO-TO-MARKET.md">JavaScript</a> · <a href="rust/GO-TO-MARKET.md">Rust</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="images/company.png" width="100%" alt="A small company">
+      <p>Teams, a closed folder, a new person, a working day, and somebody who leaves.</p>
+      <p><b>Play:</b> <a href="javascript/COMPANY.md">JavaScript</a> · <a href="rust/COMPANY.md">Rust</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="images/agents.png" width="100%" alt="Agents look inside an app">
+      <p>Five AI places and one person do 13 steps. Each step ends with the yes of the person.</p>
+      <p><b>Play:</b> <a href="javascript/LOOK-INSIDE-AN-APP.md">JavaScript</a> · <a href="rust/LOOK-INSIDE-AN-APP.md">Rust</a></p>
+    </td>
+  </tr>
+</table>
 
 Start with the sample shop. Everything happens in folders of your home folder that you can delete afterwards.
 
